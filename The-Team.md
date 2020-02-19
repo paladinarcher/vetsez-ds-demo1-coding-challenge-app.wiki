@@ -31,12 +31,13 @@ James Young
 [Jason Tatro](https://github.com/jason0848)
 ## Project Management
 [Moroni Pickering](https://github.com/moroni-pickering) 
+
 [Craig Buckmaster](https://github.com/CraigBuckmaster)
 
 
 
 
-
+[Digital Services Team Structure](https://department-of-veterans-affairs.github.io/va-digital-service-handbook/resources/more/team-structure#team-roles)
 
 
 
