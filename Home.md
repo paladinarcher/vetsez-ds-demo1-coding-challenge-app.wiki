@@ -1,8 +1,9 @@
  ![](https://www.usds.gov/assets/img/usds-logo-horizontal.png)
+# CEDAR IDIQ
 
 
 
-# Quick Navigation
+##  Quick Navigation
 | Setup Guide  |  Technical Documentation | User Research  | The Team  | Runbooks  |
 |:-:|:-:|:-:|:-:|:-:|
 |   |   |   | [The Team](https://github.com/paladinarcher/vetsez-ds-demo1-coding-challenge-app/wiki/The-Team)  |   |
