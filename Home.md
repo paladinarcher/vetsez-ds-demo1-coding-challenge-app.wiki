@@ -2,7 +2,7 @@
 
 
 
-# Quick Naviation
+# Quick Navigation
 | Setup Guide  |  Technical Documentation | User Research  | The Team  | Runbooks  |
 |:-:|:-:|:-:|:-:|:-:|
 |   |   |   | [The Team](https://github.com/paladinarcher/vetsez-ds-demo1-coding-challenge-app/wiki/The-Team)  |   |
