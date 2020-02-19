@@ -31,6 +31,7 @@ James Young
 [Jason Tatro](https://github.com/jason0848)
 ## Project Management
 [Moroni Pickering](https://github.com/moroni-pickering) 
+[Craig Buckmaster](https://github.com/CraigBuckmaster)
 
 
 
