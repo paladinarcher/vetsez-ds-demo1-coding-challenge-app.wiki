@@ -1,7 +1,7 @@
 # **The Team**
 
 ### Product Management
- [Moroni Pickering](https://github.com/moroni-pickering) 
+
 
 ## User Research
 
@@ -33,9 +33,9 @@
 
 
 
-Jeff Udell
+[Jeff Udell](https://github.com/UdellJeff)
 
-
+[Moroni Pickering](https://github.com/moroni-pickering) 
 
 James Young
 
