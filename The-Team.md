@@ -1,4 +1,6 @@
 ## Product Management
+[Moroni Pickering](https://github.com/moroni-pickering) 
+
 Enrique Gomez
 ## User Research
 James Young
@@ -8,14 +10,14 @@ James Young
 James Young
 
 [Maggie Nham](https://github.com/mmnham)
+## Content Strategy/Writing
+
 ## Technical
 [Jay Ward](https://github.com/kginstructor)
 
 [Cris Shupp](https://github.com/cshupp1)
 
 [Greg Bowman](https://github.com/gpbowman-git)
-
-
 
 [Uzma Rahman](https://github.com/UzmaKR)
 
@@ -30,14 +32,12 @@ James Young
 
 [Jason Tatro](https://github.com/jason0848)
 ## Project Management
-[Moroni Pickering](https://github.com/moroni-pickering) 
-
 [Craig Buckmaster](https://github.com/CraigBuckmaster)
 
 
 
 
-[Digital Services Team Structure](https://department-of-veterans-affairs.github.io/va-digital-service-handbook/resources/more/team-structure#team-roles)
+## [Digital Services Team Structure](https://department-of-veterans-affairs.github.io/va-digital-service-handbook/resources/more/team-structure#team-roles)
 
 
 
