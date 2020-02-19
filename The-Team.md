@@ -1,10 +1,9 @@
 ## Product Management
-
-
+Enrique Gomez
 ## User Research
-
+James Young
 ## User Experience
-
+James Young
 ## Technical
 [Jay Ward](https://github.com/kginstructor)
 
@@ -12,9 +11,7 @@
 
 [Greg Bowman](https://github.com/gpbowman-git)
 
-[Mark Viterna](https://github.com/mviterna)
 
-[Jason Tatro](https://github.com/jason0848)
 
 [Uzma Rahman](https://github.com/UzmaKR)
 
@@ -23,23 +20,19 @@
 [Kyle Winters](https://github.com/kwinters-dev)
 
 ## Policy
-
-## Performance Evaluation
-
-## Project Management
-
-
-
-
 [Jeff Udell](https://github.com/UdellJeff)
+## Performance Evaluation
+[Mark Viterna](https://github.com/mviterna)
 
+[Jason Tatro](https://github.com/jason0848)
+## Project Management
 [Moroni Pickering](https://github.com/moroni-pickering) 
 
-James Young
 
 
 
-Enrique Gomez
+
+
 
 
 
