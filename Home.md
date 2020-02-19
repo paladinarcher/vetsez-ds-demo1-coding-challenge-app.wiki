@@ -1,4 +1,4 @@
-Welcome to the vetsez-ds-demo1-coding-challenge-app wiki!
+ ![](https://www.usds.gov/assets/img/usds-logo-horizontal.png)
 
 [The Team](https://github.com/paladinarcher/vetsez-ds-demo1-coding-challenge-app/wiki/The-Team)
 
