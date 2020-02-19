@@ -2,8 +2,10 @@
 Enrique Gomez
 ## User Research
 James Young
+[Maggie Nham](https://github.com/mmnham)
 ## User Experience
 James Young
+[Maggie Nham](https://github.com/mmnham)
 ## Technical
 [Jay Ward](https://github.com/kginstructor)
 
