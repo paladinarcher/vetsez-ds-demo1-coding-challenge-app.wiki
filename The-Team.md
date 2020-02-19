@@ -1,6 +1,6 @@
 # **The Team**
 
-### Product Management
+## Product Management
 
 
 ## User Research
