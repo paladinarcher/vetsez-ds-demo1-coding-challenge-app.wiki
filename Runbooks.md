@@ -1,0 +1,1 @@
+ Documentation that describes how common incidents should be handled
