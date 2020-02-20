@@ -1,0 +1,1 @@
+Developed by [VetsEZ](https://vetsez.com/) & [Paladin & Archer](http://paladinarcher.com/v1/)
