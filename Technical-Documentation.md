@@ -1,0 +1,1 @@
+Detailed technical documentation of architecture, development, quality assurance, testing, and deployment
