@@ -3,11 +3,11 @@
 
 Enrique Gomez
 ## User Research
-James Young
+[James Young](https://github.com/jyoung2k)
 
 [Maggie Nham](https://github.com/mmnham)
 ## User Experience
-James Young
+[James Young](https://github.com/jyoung2k)
 
 [Maggie Nham](https://github.com/mmnham)
 ## Content Strategy/Writing
