@@ -12,6 +12,7 @@ James Young
 [Maggie Nham](https://github.com/mmnham)
 ## Content Strategy/Writing
 
+[Maggie Nham](https://github.com/mmnham)
 ## Technical
 [Jay Ward](https://github.com/kginstructor)
 
