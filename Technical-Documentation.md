@@ -9,7 +9,7 @@ Detailed technical documentation of architecture, development, quality assurance
 3. Ruby on Rails version 5.2.3
     * A popular, open source web framework.
 4. Postgres 12
-    * An open source RDBMS
+    * An open source RDBMS.
 5. React 16.9.0
     * An open source JavaScript library, created by Facebook, for building user interfaces.
 6. Jest 24.9
